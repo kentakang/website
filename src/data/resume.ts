@@ -85,7 +85,7 @@ export const resume = {
         {
             period: "2025. 09 - present",
             role: "Founder",
-            organization: "Spikalabs Co, Ltd.",
+            organization: "spikalabs Co, Ltd.",
             url: "https://spikalabs.co.kr",
         },
         {
