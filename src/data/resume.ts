@@ -89,12 +89,6 @@ export const resume = {
             url: "https://spikalabs.co.kr",
         },
         {
-            period: "2025. 07 - present",
-            role: "Co-Founder",
-            organization: "Repixel Co, Ltd.",
-            url: "https://repixel.co.kr",
-        },
-        {
             period: "2021. 02 - 2025.07",
             role: "Co-Founder and Chief Technology Officer",
             organization: "Investy Co, Ltd.",
